@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Glass",
+  "description": "Interactive 3D terrarium simulator with customizable procedural plants, animated creatures, handcrafted glass vessels, and dynamic lighting moods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
